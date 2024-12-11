@@ -119,5 +119,5 @@ We currently support the following monitor input and output types:
 | Int | 64-bit signed integers   | {"Int": 42} |
 | Bool | Booleans (used for Boolean monitor judgements)   | {"Bool": true} |
 | Str | UTF-8 encoded strings  | {"Str": "Hello World"} |
-S
+
 This message format will be extended in the future to support realtime monitoring and additional data types.
